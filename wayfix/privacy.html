@@ -27,7 +27,7 @@
   <body>
     <main>
       <h1>Wayfix privacy policy</h1>
-      <p class="meta">Last updated: 24 December 2026</p>
+      <p class="meta">Last updated: 26 December 2026</p>
       <p>Wayfix ("the app") is published by Appsolute Dev (Appsolute Solutions), South Africa. This policy explains what the app does with your information. The short version: there is no account and we run no server that receives anything. Your position goes from your phone to your own camera, and your routes stay on your phone until you share them.</p>
       <p>Contact: <a href="mailto:support@appsolutedev.com">support@appsolutedev.com</a><br />Web version: <a href="https://appsolutedev.com/wayfix/privacy.html">https://appsolutedev.com/wayfix/privacy.html</a></p>
       <h2>Location</h2>
@@ -42,21 +42,25 @@
       <p>While a camera is connected Android shows a notification, if you allow notifications. Wayfix does not ask for the "all the time" location permission.</p>
       <h2>Bluetooth</h2>
       <p>Wayfix uses Bluetooth to find, connect to, wake and control your camera. It does not work out where you are from Bluetooth devices nearby. The camera tells the app its name, model, battery, free space and recording state. This stays on your phone.</p>
+      <p>Remote mode is an experiment that you switch on yourself in Settings. While it runs, Wayfix gives your phone the Bluetooth name of a GPS remote, because cameras look for that name. Every other Bluetooth device sees this name too. Your phone gets its own name back when you release the camera, or when you open Wayfix again.</p>
       <h2>Videos</h2>
-      <p>You pick a video yourself for the overlay studio or the clip check. It is read and processed on your phone. The original is not changed. A finished overlay video is saved to your gallery. Wayfix has no access to your other videos and photos.</p>
+      <p>You pick a video yourself for the overlay studio or the clip check. It is read and processed on your phone. The original is not changed. A finished overlay video is saved to your gallery. Wayfix does not open your other videos and photos. On Android 8 and 9 it asks for the storage permission before it saves a video, because those versions want it for that, and uses it for nothing else.</p>
       <h2>What is stored on your phone</h2>
       <ul>
-        <li>Your settings, the camera you used last, the results of compatibility checks and the state of the free trial.</li>
-        <li>Your takes: time, length, camera model and route.</li>
-        <li>A diagnostics log of what the camera and Wayfix said to each other, without positions. It leaves the phone only if you share it.</li>
+        <li>Your settings, the state of the free trial and of your purchase, and whether a camera has started and stopped for this phone.</li>
+        <li>The camera you used last: its name, model, id and Bluetooth address.</li>
+        <li>Your takes: time, length, route, the model, name and id of the camera, the file name of the clip, how the take ended, how much GPS was sent, and what a clip check found.</li>
+        <li>A random id that Wayfix makes up and gives to your camera, so that the camera knows this phone again. It says nothing about you.</li>
+        <li>Your phone's own Bluetooth name, for as long as remote mode replaces it.</li>
+        <li>The result of a camera check, and a diagnostics log of what the camera and Wayfix said to each other, without positions. Both are gone when the app is closed, except for the copy of a file you shared (see below). They leave the phone only if you share them.</li>
       </ul>
-      <p>Android's own backup may keep a copy of your settings and trial state in your Google account under Google's terms. Your takes and routes are left out of it.</p>
+      <p>Android's own backup may keep a copy of your settings, the trial state and whether a camera has started and stopped in your Google account, under Google's terms. Your takes, your routes and the camera you used last are left out of it.</p>
       <h2>Purchases</h2>
       <p>Wayfix Pro is sold through Google Play. Google handles the payment, and we never see your card details. The app asks Google Play on your phone whether you own Pro. Google's billing software inside the app may send Google technical information about how it works. This is covered by Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. As the seller we can see order records in Google Play, such as the order number, country and price.</p>
       <h2>What Wayfix does not do</h2>
       <ul><li>No accounts.</li><li>No advertising and no advertising identifiers.</li><li>No analytics or crash reporting software of ours or of other companies.</li><li>No selling or sharing of your data.</li><li>No access to your contacts, microphone or the camera of your phone.</li></ul>
       <h2>Sharing files and emailing us</h2>
-      <p>FIT, GPX, video and diagnostics files go only where you send them with your phone's share sheet. FIT and GPX files contain your route. If you email us, we use your message and address only to answer you, and delete them when you ask.</p>
+      <p>FIT, GPX, video and diagnostics files go only where you send them with your phone's share sheet. FIT and GPX files contain your route. To hand over a FIT, GPX or diagnostics file, Wayfix first makes a copy of it in its own storage. The copy is deleted when you share another file or open Wayfix again an hour or more later. The copy of a route is also deleted together with its take. If you email us, we use your message and address only to answer you, and delete them when you ask.</p>
       <h2>Keeping and deleting your data</h2>
       <p>Takes stay on your phone until you delete them. Delete the app's data in Android's settings, or uninstall the app, to remove everything the app has stored. Videos and files you saved or shared, and videos on your camera, are yours to delete.</p>
       <h2>Children</h2>
