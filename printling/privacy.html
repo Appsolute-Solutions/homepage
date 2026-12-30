@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Printling privacy policy</title>
-    <meta name="description" content="How Printling handles your photos and models." />
+    <meta name="description" content="How Printling handles your photos and models, your printer and usage statistics." />
     <link rel="icon" href="../assets/favicon.png" type="image/png" />
     <style>
       :root { color-scheme: light dark; --ink: #17181c; --muted: #5b5e66; --line: #e6e6e3; --bg: #fff; --link: #1a56b0; }
@@ -28,7 +28,8 @@
     <main>
       <h1>Printling privacy policy</h1>
       <p class="meta">Last updated: 30 December 2026</p>
-      <p>Printling ("the app") is published by Appsolute Dev (Appsolute Solutions), South Africa. It turns a photo of an object into a 3D model you can print. The short version: there is no account, no advertising and no usage tracking. Your photo is sent to our server and to an AI service to make the model, and is deleted from our server within a day or so.</p>
+      <p>Printling ("the app") is published by Appsolute Dev (Appsolute Solutions), South Africa. It turns a photo of an object into a 3D model you can print. The short version: there is no account and no advertising. Your photo is sent to our server and to an AI service to make the model, and is deleted from our server within a day or so. A print goes from your phone straight to your own printer. Usage statistics go to Google Analytics. They never contain your photos, your models or anything you type, you can switch them off, and in Europe the app asks first.</p>
+      <p>New in this version: sending to a printer and the usage statistics, which both come with Printling 1.1.0. Version 1.0.0 has neither.</p>
       <p>Contact: <a href="mailto:support@appsolutedev.com">support@appsolutedev.com</a><br />Web version: <a href="https://appsolutedev.com/printling/privacy.html">https://appsolutedev.com/printling/privacy.html</a></p>
       <h2>Your photos</h2>
       <ul>
@@ -45,11 +46,38 @@
         <li>Detailed models and our records are copied every night to a second server of ours, encrypted. Copies older than two weeks are deleted.</li>
         <li>If you report a problem with a model, we store the reason. We look at the model itself only if you tick the box that allows it.</li>
       </ul>
+      <h2>Your printer</h2>
+      <ul>
+        <li><strong>Finding it.</strong> While the app shows the page for choosing a printer, it asks the devices in your Wi-Fi whether they are a 3D printer. The names and addresses it finds stay on your phone.</li>
+        <li><strong>The print file.</strong> Our server makes it. For this it gets the size, the plastic, the quality and which printer model you have, but not where your printer is or what it is called. It keeps the file for 24 hours, so you do not have to wait for the same one twice.</li>
+        <li><strong>Sending it.</strong> The file goes from your phone straight to your printer, inside your own Wi-Fi. These printers offer no encryption there, so other people in the same Wi-Fi could read it. On the printer the file stays until you delete it there.</li>
+        <li><strong>What the app remembers.</strong> The address and the model of the printers you set up, your last choices, and which print is running. If your printer asks for a key or a password, the app keeps it encrypted on your phone and gives it only to that printer. You can remove a printer in the app under Settings, Printers.</li>
+      </ul>
       <h2>Your credits</h2>
       <ul>
         <li>The app has no account. Our server gives it a random key instead, which holds your credits. It says nothing about who you are.</li>
         <li>Google Block Store, a part of Google Play services, can carry this key to your next phone together with your Google backup. We cannot read it there.</li>
-        <li>Google Play handles payments. We never see your card. We store Google's order number and purchase token, the pack you bought and when, so we can add the credits and handle refunds.</li>
+        <li>Google Play handles payments. We never see your card. We store Google's order number and purchase token, the pack you bought and when, so we can add the credits and handle refunds. Google's billing software inside the app may send Google technical information about how it works, also while the usage statistics are off.</li>
+      </ul>
+      <h2>Usage statistics</h2>
+      <p>The app uses Google Analytics for Firebase to count what happens in it. We cannot try every 3D printer ourselves, so this is how we learn which ones work, where people get stuck, what to improve and what makes people buy credits.</p>
+      <ul>
+        <li><strong>Your choice.</strong> In the European Economic Area, the United Kingdom and Switzerland the app asks first, and no statistics are sent before you say yes. Elsewhere they are on from the start. Everywhere you can switch them off or on at any time in the app, under Settings, Usage statistics.</li>
+        <li><strong>What the app counts.</strong>
+          <ul>
+            <li>Which pages of the app you open.</li>
+            <li>That a photo was used, whether it came from the camera or your gallery, which side it shows, and whether the object could be cut out.</li>
+            <li>That a draft or a detailed model was made, from how many sides, how long it took, and whether it can be printed or why it did not work.</li>
+            <li>That a file was saved, with its type, the rough size of the model and the result of the strength check.</li>
+            <li>Whether a printer was found and set up, with its model, the software it runs, and whether you typed its address. Never the address itself.</li>
+            <li>That a print was sent, started or ended, with the printer's model and software, the quality, the plastic, the rough size, and the reason when something was in the way.</li>
+            <li>That the credits page was opened, and from where. That a purchase was started, paid, left or is waiting for payment, with the price, the currency, the order number and the reason when nothing was bought.</li>
+          </ul>
+        </li>
+        <li><strong>What is never in it.</strong> Your photos, your models and their names, file names, the name, address, key or password of your printer, and anything you type.</li>
+        <li><strong>What Google adds.</strong> Two random numbers for this installation of the app (the app instance ID and the Firebase installation ID), the model of your phone, the versions of Android and of the app, your language, your time zone, when and how long you use the app, that it was updated, reset or removed, how you came to it on Google Play, and the country, region or city that Google works out from your internet address. The advertising ID is switched off, and the app has no permission to read it.</li>
+        <li><strong>Who has it.</strong> Google processes these statistics for us, also in other countries, under the Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. See also how Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>. We do not sell the statistics, pass them on or use them for advertising.</li>
+        <li><strong>How long.</strong> Google deletes the records of an installation about 14 months after you last used the app. Totals that no longer belong to an installation can stay longer. When you switch the statistics off, the app gives up both random numbers and has Google delete the second one. If you switch them on again, you count as a new installation.</li>
       </ul>
       <h2>What else our server records</h2>
       <ul>
@@ -58,13 +86,15 @@
         <li><strong>What was made.</strong> When a model was made, which kind, whether it worked and what it cost us. These records are deleted after 30 days, or later when they belong to a model we still keep for you.</li>
       </ul>
       <h2>What Printling does not do</h2>
-      <ul><li>No accounts, names or email addresses.</li><li>No advertising and no advertising identifiers.</li><li>No analytics software. Google Play shows us general numbers about installs and crashes from phones whose owners share them with Google.</li><li>No selling of your data.</li><li>No access to your location, contacts or microphone.</li></ul>
+      <ul><li>No accounts, names or email addresses.</li><li>No advertising and no advertising identifiers.</li><li>No statistics but the ones described above. Google Play also shows us general numbers about installs and crashes from phones whose owners share them with Google.</li><li>No selling of your data.</li><li>No access to your phone's location, your contacts or the microphone. The usage statistics only know the country, region or city that Google works out from your internet address.</li></ul>
       <p>To cut out objects on your phone the app uses Google ML Kit. The pictures stay on your phone. Google may collect technical information about how ML Kit performs, such as the phone model and an identifier for the installation. See <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
       <h2 id="delete">Deleting your data</h2>
       <ul>
         <li>In the app, open My models, Settings, Delete my data. This removes all photos and models from your phone and from our server right away. Encrypted copies are gone two weeks later.</li>
         <li>Your credits stay, because you paid for them. So do the purchase records, which we need for refunds and taxes. To stop anyone from getting free models again and again, a record that a model was made, without the photo or the model, stays for 7 days.</li>
-        <li>You can delete a single model from your phone at any time. Files you saved or shared are yours to delete.</li>
+        <li>You can delete a single model from your phone at any time. Files you saved or shared, also the ones on your printer, are yours to delete.</li>
+        <li>To stop the usage statistics, switch them off in Settings. The app then gives up the numbers Google knows it by.</li>
+        <li>The printers you set up are only remembered on your phone. Remove them under Settings, Printers, or by deleting the app.</li>
         <li>If you already removed the app, write to <a href="mailto:support@appsolutedev.com">support@appsolutedev.com</a> with the date and, if you bought credits, the Google order number, so we can find your data. Without a purchase there may be nothing that shows which data is yours. It is then deleted at the times above.</li>
       </ul>
       <h2>Where your data is</h2>
@@ -72,7 +102,7 @@
       <h2>Children</h2>
       <p>Printling is not directed at children under 13, and we do not knowingly collect information about them.</p>
       <h2>Your rights</h2>
-      <p>We use your photo because you ask us to make a model from it, and the records to run a fair and safe service. Under POPIA, the UK or EU GDPR and other laws you can ask what we hold, have it corrected or deleted, or complain to your data protection authority. Write to <a href="mailto:support@appsolutedev.com">support@appsolutedev.com</a>.</p>
+      <p>We use your photo because you ask us to make a model from it, and the records to run a fair and safe service. The usage statistics rest on your consent where the law asks for it, and elsewhere on our interest in making the app better. Under POPIA, the UK or EU GDPR and other laws you can ask what we hold, have it corrected or deleted, or complain to your data protection authority. Write to <a href="mailto:support@appsolutedev.com">support@appsolutedev.com</a>.</p>
       <h2>Changes</h2>
       <p>If this policy changes, the new version will be on this page with a new date, and important changes will be noted in the app's release notes.</p>
     </main>
